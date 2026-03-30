@@ -1,22 +1,36 @@
-# Node modules
+# === Dependencies ===
 */node_modules
 node_modules/
+.pnpm-store/
 
-# Environment variables
+# === Environment & Secrets ===
 .keys/
 .env
-.env.testnet
+.env.*
+!.env.example
 
-# generated keys
-docker/.env.sui
-docker/world-contracts/
+# === Build artifacts ===
+contracts/build/
+dist/
+*.tsbuildinfo
+
+# === OS Files ===
 .DS_Store
+Thumbs.db
 
-deployments/*
-test-resources.json
+# === IDE/Editor ===
+.vscode/
+.idea/
+*.swp
+*.swo
 
-dapps/frontend
-.DS_Store
+# === Logs ===
+*.log
+npm-debug.log*
+pnpm-debug.log*
 
-.pnpm-store/
-move-contracts/**/build/**/
+# === Media / Large Files ===
+*.MOV
+*.mp4
+*.avi
+*.mkv
